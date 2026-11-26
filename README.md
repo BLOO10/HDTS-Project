@@ -21,4 +21,4 @@ g++ main.cpp -o main
 ```
 
 ## Group Members
-Abdulelah Fahd alarm - 6012 - 432111201
+Abdulelah Fahd alamri - 6012 - 432111201
